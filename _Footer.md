@@ -1,1 +1,1 @@
-![Cyllenex PTE](https://media.licdn.com/media/p/3/005/021/0ce/3e59ac7.png)
+![Cyllenex PTE](https://media.licdn.com/media/p/7/005/021/0cf/00cfaa9.png)
